@@ -1,0 +1,21 @@
+# 后端构建产物与运行时文件
+xinyang-tea-mall/target/
+xinyang-tea-mall/uploads/
+
+# 前端依赖与构建产物
+xymjshop/node_modules/
+xymjshop/dist/
+xymjshop/dist-ssr/
+
+# 编辑器与系统临时文件
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# 日志与本地环境配置
+logs/
+*.log
+*.local
+*.env

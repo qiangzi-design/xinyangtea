@@ -1,0 +1,24 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  datasource:
+    # 数据库配置从环境变量读取，避免把账号密码写死在代码仓库中
+    url: ${DB_URL:jdbc:mysql://localhost:3306/xinyang_tea_db?useSSL=false&serverTimezone=UTC&characterEncoding=utf-8}
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:123456}
+    driver-class-name: ${DB_DRIVER:com.mysql.cj.jdbc.Driver}
+
+  jpa:
+    hibernate:
+      ddl-auto: ${JPA_DDL_AUTO:validate}
+    show-sql: ${JPA_SHOW_SQL:false}
+    open-in-view: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+
+
+  web:
+    resources:
+      static-locations: classpath:/static/, file:./uploads/
